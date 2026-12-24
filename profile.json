@@ -1,0 +1,12 @@
+{
+  "username": "codeBear-1",
+  "name": "CodeBear",
+  "tagline": "在代码里探索，在实践中生长。",
+  "focus": "一些算法，一些后端，还有不断拓宽的好奇心。",
+  "projects": [
+    {"repo":"wms-test","zh":"仓储管理项目，从阅读代码到理解业务。","en":"A warehouse management project to learn from."},
+    {"repo":"sl-express","zh":"物流业务系统，探索真实项目的组织方式。","en":"Exploring the structure of a logistics application."},
+    {"repo":"algorithm-pattern","zh":"算法与解题模式，把思路一点点理清。","en":"Algorithms, patterns, and a little more clarity."},
+    {"repo":"project-based-learning","zh":"跟着项目学习，让知识落在具体的问题上。","en":"Learning by building, one project at a time."}
+  ]
+}
