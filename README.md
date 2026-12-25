@@ -18,7 +18,7 @@
 
 <p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="label-year-narrow-dark.svg"><source media="(max-width: 600px)" srcset="label-year-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="label-year-dark.svg"><img src="label-year-light.svg" alt="这一年 · the past year" width="100%"></picture></p>
 
-<p><a href="https://github.com/codeBear-1#contribution-activity"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="year-narrow-dark.svg"><source media="(max-width: 600px)" srcset="year-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="year-dark.svg"><img src="year-light.svg" alt="1 个活跃日；公开 GitHub 活动，更新于 2026-12-24" width="100%"></picture></a></p>
+<p><a href="https://github.com/codeBear-1#contribution-activity"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="year-narrow-dark.svg"><source media="(max-width: 600px)" srcset="year-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="year-dark.svg"><img src="year-light.svg" alt="2 个活跃日；公开 GitHub 活动，更新于 2026-12-25" width="100%"></picture></a></p>
 
 <p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="label-pause-narrow-dark.svg"><source media="(max-width: 600px)" srcset="label-pause-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="label-pause-dark.svg"><img src="label-pause-light.svg" alt="片刻留白 · a little breathing room" width="100%"></picture></p>
 
